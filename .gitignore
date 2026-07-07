@@ -1,0 +1,10 @@
+# Build output
+/build/
+compile_commands.json
+
+# Market data (large binaries — keep out of git)
+/data/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db

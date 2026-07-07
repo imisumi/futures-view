@@ -1,0 +1,4 @@
+{
+  "cmake.configurePreset": "debug",
+  "cmake.buildPreset": "debug"
+}

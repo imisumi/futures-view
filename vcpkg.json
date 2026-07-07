@@ -1,0 +1,19 @@
+{
+  "name": "trading-view",
+  "version": "0.1.0",
+  "builtin-baseline": "ab1c725fb831c0f2a591289dfd146be871a570a7",
+  "dependencies": [
+    "openssl",
+    "zstd"
+  ],
+  "overrides": [
+    {
+      "name": "openssl",
+      "version": "3.6.3"
+    },
+    {
+      "name": "zstd",
+      "version": "1.5.7"
+    }
+  ]
+}
